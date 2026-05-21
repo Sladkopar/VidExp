@@ -26,6 +26,6 @@ Extracts frames, computes embeddings with a pre‑trained model via TensorFlow.j
 ### Clone & Install
 
 ```bash
-git clone https://github.com/yourusername/video-embedding-explorer.git
+git clone https://github.com/Sladkopar/VidExp.git
 cd video-embedding-explorer
 npm install
