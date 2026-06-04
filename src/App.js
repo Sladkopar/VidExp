@@ -229,7 +229,7 @@ function App() {
                 
                 {/* Precomputed mode card */}
                 <div style={{ flex: 1, border: '1px solid #ccc', borderRadius: '8px', padding: '15px' }}>
-                    <h3>⚡ Load Precomputed Embeddings</h3>
+                    <h3>Load Precomputed Embeddings</h3>
                     <div style={{ marginTop: '10px' }}>
                         <label>JSON (embeddings): </label>
                         <input type="file" accept=".json" onChange={handleJsonSelect} />
@@ -249,7 +249,7 @@ function App() {
             
             {/* Parameters (shared, can be adjusted) */}
             <div style={{ marginBottom: '20px', padding: '15px', border: '1px solid #ccc', borderRadius: '8px' }}>
-                <h3>⚙️ UMAP Parameters (live & precomputed)</h3>
+                <h3>UMAP Parameters (live & precomputed)</h3>
                 <div style={{ display: 'flex', gap: '15px', flexWrap: 'wrap' }}>
                     <label>nNeighbors: <input type="number" name="nNeighbors" value={params.nNeighbors} step="1" min="2" onChange={handleParamChange} /></label>
                     <label>minDist: <input type="number" name="minDist" value={params.minDist} step="0.05" min="0.01" max="0.99" onChange={handleParamChange} /></label>
@@ -265,7 +265,7 @@ function App() {
                 <div style={{ marginBottom: '20px' }}>
                     <h3>{progress.stage}</h3>
                     <progress value={progress.percent} max="100" style={{ width: '100%' }} />
-                    {numFrames > 0 && <p>📊 Frames extracted: {numFrames}</p>}
+                    {numFrames > 0 && <p>Frames extracted: {numFrames}</p>}
                 </div>
             )}
             
@@ -286,7 +286,7 @@ function App() {
                         <video ref={videoRef} src={videoUrl} controls style={{ width: '100%', maxHeight: '500px', background: 'black' }} />
                         {points && (
                             <p style={{ marginTop: '10px', fontSize: '0.9em', color: '#555' }}>
-                                💡 Click any heatmap point – video seeks to that frame.
+                                Click any heatmap point – video seeks to that frame.
                             </p>
                         )}
                     </div>
